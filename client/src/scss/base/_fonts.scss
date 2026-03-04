@@ -1,0 +1,17 @@
+@mixin font-face($name, $file, $weight) {
+  @font-face {
+    font-family: "#{$name}";
+    font-weight: #{$weight};
+    src: url("./assets/fonts/#{$file}.otf");
+  }
+}
+
+@include font-face(Pretendard, Pretendard-Thin, 100);
+@include font-face(Pretendard, Pretendard-ExtraLight, 200);
+@include font-face(Pretendard, Pretendard-Light, 300);
+@include font-face(Pretendard, Pretendard-Regular, normal);
+@include font-face(Pretendard, Pretendard-Medium, 500);
+@include font-face(Pretendard, Pretendard-SemiBold, 600);
+@include font-face(Pretendard, Pretendard-Bold, bold);
+@include font-face(Pretendard, Pretendard-ExtraBold, 800);
+@include font-face(Pretendard, Pretendard-Black, 900);
